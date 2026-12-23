@@ -1,0 +1,15 @@
+DUELO HACKS - Fabric, Minecraft Java 1.21.1
+
+Compilar
+1. Instalar JDK 21 y Gradle 8.10.
+2. Abrir una terminal en esta carpeta y ejecutar: gradle build
+3. El mod queda en build/libs/duelo-hacks-1.0.jar
+
+Instalar
+1. Instalar Fabric Loader para 1.21.1 (fabricmc.net).
+2. Copiar a la carpeta mods: el jar de arriba y Fabric API para 1.21.1.
+
+Usar
+- Shift derecho abre y cierra el menú.
+- Solo funciona en mundo propio, LAN, Radmin VPN o Hamachi (conectando por IP).
+- Para Volar en un servidor dedicado: allow-flight=true en server.properties.
